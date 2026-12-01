@@ -27,3 +27,8 @@ Chronological log of user requirements, clarifications, architectural decisions,
    - Single bilingual JSON data file (`src/data/portfolio.json`) supporting instant EN / VI switching.
    - Bento Grid layout with Frosted Glassmorphism, Multi-layer Aurora Gradients, Interactive Engineering Workbench, `⌘K` Command Palette, Contact Drawer, and Native View Transitions (`view-transition-name`) to `/projects/[slug]`.
    - Dynamic `next/og` social cards, `sitemap.xml`, `robots.txt`, and AI-DLC harness steering files.
+
+## 2026-11-30 — Typography Update
+8. **Font Update (`Be Vietnam Pro`)**: Replaced `Syne` and `Plus_Jakarta_Sans` in `src/app/layout.tsx` with `Be_Vietnam_Pro` (`subsets: ["latin", "vietnamese"]`, weights `400–800`) mapped to `--font-sans` and aliased `--font-display: var(--font-sans)` in `src/styles/tokens.css`, keeping `JetBrains_Mono` for `--font-mono`.
+9. **Live Products Integration (`Xưởng Phần Mềm` & `TienIchDev`)**: Added bilingual `products` data to `src/data/portfolio.json` (`https://xuong-phan-mem.pages.dev/` and `https://tien-ich-dev.pages.dev/`), created `src/components/ProductsBento.tsx` + `ProductsBento.module.css` between Hero and Case Studies, and wired quick-launch entries into `CommandPalette.tsx` and `ContactBento.tsx` footer.
+10. **Custom App Icon (`pvs`)**: Removed default Next.js `src/app/favicon.ico` and added custom `src/app/icon.svg` + `src/app/apple-icon.tsx` (`next/og`) featuring the `pvs` monogram in the Aurora Glacier style.

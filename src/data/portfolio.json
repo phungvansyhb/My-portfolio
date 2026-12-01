@@ -64,6 +64,13 @@
         "timezoneLabel": "Base & Timezone",
         "focusTitle": "Core Engineering Focus"
       },
+      "products": {
+        "eyebrow": "Shipped & Live",
+        "title": "Live Products",
+        "subtitle": "Production web apps I built and maintain in the wild — click to launch.",
+        "liveBadge": "LIVE",
+        "visitLabel": "Launch App"
+      },
       "projects": {
         "eyebrow": "Selected Engineering Work",
         "title": "Architecture & Case Studies",
@@ -138,6 +145,13 @@
         "timezoneLabel": "Vị trí & Múi giờ",
         "focusTitle": "Trọng tâm Kỹ thuật"
       },
+      "products": {
+        "eyebrow": "Sản phẩm Đang vận hành",
+        "title": "Sản phẩm Thực tế",
+        "subtitle": "Các sản phẩm web tôi trực tiếp xây dựng và vận hành công khai — nhấn để trải nghiệm ngay.",
+        "liveBadge": "LIVE",
+        "visitLabel": "Mở sản phẩm"
+      },
       "projects": {
         "eyebrow": "Dự án Tiêu biểu",
         "title": "Kiến trúc & Case Study",
@@ -192,6 +206,44 @@
       }
     }
   },
+  "products": [
+    {
+      "id": "xuong-phan-mem",
+      "url": "https://xuong-phan-mem.pages.dev/",
+      "domain": "xuong-phan-mem.pages.dev",
+      "icon": "layers",
+      "en": {
+        "name": "Xưởng Phần Mềm",
+        "badge": "UI & SEO Showcase",
+        "tagline": "Curated gallery of interactive, SEO-ready website & software templates across industries — Luxury Nail Studios, E-commerce, SaaS, Bistro Dining, and STEM Education.",
+        "highlights": ["Multi-Industry UI", "SEO-First", "Interactive Demos"]
+      },
+      "vi": {
+        "name": "Xưởng Phần Mềm",
+        "badge": "Thư viện Giao diện",
+        "tagline": "Tuyển tập mẫu website và giao diện phần mềm tương tác chuẩn SEO theo từng ngành hàng: Tiệm Nail Luxury, E-commerce, SaaS, Portfolio sáng tạo, Nhà hàng Bistro và Giáo dục STEM.",
+        "highlights": ["Đa ngành hàng", "Chuẩn SEO", "Demo tương tác"]
+      }
+    },
+    {
+      "id": "tien-ich-dev",
+      "url": "https://tien-ich-dev.pages.dev/",
+      "domain": "tien-ich-dev.pages.dev",
+      "icon": "wrench",
+      "en": {
+        "name": "TienIchDev",
+        "badge": "Developer Toolkit",
+        "tagline": "28+ privacy-first, 100% client-side browser utilities for engineers: image compression, JSON/YAML/CSV, JWT & SHA-256, Regex tester, OKLCH/WCAG, Cron, and network diagnostics.",
+        "highlights": ["28+ Dev Tools", "100% Client-Side", "4 Locales"]
+      },
+      "vi": {
+        "name": "TienIchDev",
+        "badge": "Bộ công cụ Dev",
+        "tagline": "Hơn 28 tiện ích lập trình chạy 100% trên trình duyệt, bảo mật dữ liệu tại chỗ: nén & chuyển đổi ảnh, JSON/YAML/CSV, JWT, SHA-256, Regex, OKLCH/WCAG, Cron và chẩn đoán mạng.",
+        "highlights": ["28+ Công cụ", "100% Client-Side", "4 Ngôn ngữ"]
+      }
+    }
+  ],
   "projects": [
     {
       "slug": "aegis-edge-gateway",

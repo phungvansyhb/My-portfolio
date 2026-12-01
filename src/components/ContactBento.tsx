@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Check, Copy, Mail, Send, X } from "lucide-react";
+import { ArrowUpRight, Check, Copy, Mail, Send, X } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { portfolioData } from "@/lib/portfolio";
 import { useLanguage } from "./LanguageProvider";
@@ -67,7 +67,20 @@ export function ContactBento() {
         <span>
           © {new Date().getFullYear()} {portfolioData.profile.name}. {footerCopy.note}
         </span>
-        <span>{footerCopy.editHint}</span>
+        <div className={styles.footerLinks}>
+          {portfolioData.products.map((product) => (
+            <a
+              key={product.id}
+              href={product.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.footerLink}
+            >
+              <span>{product[locale].name}</span>
+              <ArrowUpRight size={13} />
+            </a>
+          ))}
+        </div>
       </div>
 
       <AnimatePresence>

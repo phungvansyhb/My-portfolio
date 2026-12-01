@@ -54,6 +54,22 @@ export interface SkillGroup {
   }[];
 }
 
+export interface ProductLocaleContent {
+  name: string;
+  badge: string;
+  tagline: string;
+  highlights: string[];
+}
+
+export interface ProductItem {
+  id: string;
+  url: string;
+  domain: string;
+  icon: "layers" | "wrench";
+  en: ProductLocaleContent;
+  vi: ProductLocaleContent;
+}
+
 export interface ExperienceItem {
   period: string;
   company: string;
@@ -63,8 +79,9 @@ export interface ExperienceItem {
 
 export type PortfolioData = Omit<
   typeof rawData,
-  "projects" | "skills" | "experience"
+  "products" | "projects" | "skills" | "experience"
 > & {
+  products: ProductItem[];
   projects: ProjectItem[];
   skills: SkillGroup[];
   experience: ExperienceItem[];

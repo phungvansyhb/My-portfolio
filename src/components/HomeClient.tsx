@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { BentoHero } from "./BentoHero";
+import { ProductsBento } from "./ProductsBento";
 import { ProjectsBento } from "./ProjectsBento";
 import { StackExperienceBento } from "./StackExperienceBento";
 import { ContactBento } from "./ContactBento";
@@ -18,6 +19,7 @@ export function HomeClient() {
   return (
     <main className="page-shell">
       <BentoHero />
+      <ProductsBento />
       <ProjectsBento highlightedSlugs={highlightedSlugs} />
       <StackExperienceBento
         activeSkill={activeSkill}

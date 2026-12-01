@@ -86,6 +86,15 @@ export function CommandPalette() {
       run: () => setPalette(pal.id),
     }));
 
+    const productActions: CommandAction[] = portfolioData.products.map((prod) => ({
+      id: `product-${prod.id}`,
+      group: "actions",
+      label: prod[locale].name,
+      meta: prod.domain,
+      icon: <ArrowUpRight size={15} />,
+      run: () => window.open(prod.url, "_blank", "noopener,noreferrer"),
+    }));
+
     return [
       ...projectActions,
       {
@@ -115,6 +124,7 @@ export function CommandPalette() {
         run: toggleLocale,
       },
       ...paletteActions,
+      ...productActions,
       {
         id: "copy-email",
         group: "actions",
