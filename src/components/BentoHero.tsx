@@ -5,7 +5,6 @@ import Image from "next/image";
 import { ArrowDownRight, ArrowUpRight, Check, Command, Copy, MapPin } from "lucide-react";
 import { motion } from "framer-motion";
 import { portfolioData } from "@/lib/portfolio";
-import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
 import { useLanguage } from "./LanguageProvider";
 import { ViewTransitionLink } from "./ViewTransitionLink";
 import styles from "./BentoHero.module.css";
@@ -104,27 +103,6 @@ export function BentoHero() {
             <Command size={15} />
             <span>{heroCopy.ctaSecondary}</span>
           </button>
-
-          <div className={styles.socialGroup}>
-            <a
-              href={profile.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.socialBtn}
-              aria-label="GitHub"
-            >
-              <GitHubIcon size={17} />
-            </a>
-            <a
-              href={profile.linkedinUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.socialBtn}
-              aria-label="LinkedIn"
-            >
-              <LinkedInIcon size={17} />
-            </a>
-          </div>
         </div>
       </motion.article>
 
@@ -267,8 +245,8 @@ export function BentoHero() {
         <div className="mono-label">{heroCopy.focusTitle}</div>
         <div className={styles.statsInline}>
           {portfolioData.stats.map((stat) => (
-            <div key={stat.value}>
-              <div className={styles.statVal}>{stat.value}</div>
+            <div key={stat.id}>
+              <div className={styles.statVal}>{stat[locale].value}</div>
               <div className={styles.statLbl}>{stat[locale].label}</div>
             </div>
           ))}

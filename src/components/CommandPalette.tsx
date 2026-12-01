@@ -143,14 +143,6 @@ export function CommandPalette() {
           );
         },
       },
-      {
-        id: "open-github",
-        group: "actions",
-        label: "GitHub Profile",
-        meta: portfolioData.profile.handle,
-        icon: <ArrowUpRight size={15} />,
-        run: () => window.open(portfolioData.profile.githubUrl, "_blank", "noopener,noreferrer"),
-      },
     ];
   }, [locale, mode, navigateWithTransition, setPalette, toggleLocale, toggleMode, triggerToast]);
 

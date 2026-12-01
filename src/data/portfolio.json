@@ -3,11 +3,8 @@
     "name": "Phùng Văn Sỹ",
     "monogram": "PVS.",
     "handle": "@phungvansyhb",
-    "email": "contact@phungvansy.dev",
+    "email": "phungvansyhbfw@gmail.com",
     "location": "Hanoi, Vietnam (UTC+7)",
-    "githubUrl": "https://github.com/phungvansyhb",
-    "linkedinUrl": "https://linkedin.com/in/phungvansyhb",
-    "resumeUrl": "#contact",
     "en": {
       "role": "Full-Stack Software Engineer",
       "availability": "Available for Staff / Senior Full-Stack & Architecture roles",
@@ -27,19 +24,19 @@
   },
   "stats": [
     {
-      "value": "99.98%",
-      "en": { "label": "Production Uptime" },
-      "vi": { "label": "Độ ổn định hệ thống" }
+      "id": "experience",
+      "en": { "value": "5+", "label": "Years of Experience" },
+      "vi": { "value": "5+", "label": "Năm kinh nghiệm" }
     },
     {
-      "value": "< 42ms",
-      "en": { "label": "Global Edge TTFB" },
-      "vi": { "label": "Độ trễ Edge toàn cầu" }
+      "id": "products",
+      "en": { "value": "50+", "label": "Products Shipped" },
+      "vi": { "value": "50+", "label": "Sản phẩm" }
     },
     {
-      "value": "4+",
-      "en": { "label": "Years Shipping Full-Stack" },
-      "vi": { "label": "Năm phát triển Full-Stack" }
+      "id": "users",
+      "en": { "value": "1M+", "label": "Users Reached" },
+      "vi": { "value": "1Tr+", "label": "Người dùng tiếp cận" }
     }
   ],
   "ui": {
@@ -475,39 +472,66 @@
   ],
   "experience": [
     {
-      "period": "2024 — Present",
-      "company": "Independent / Product Engineering Studio",
+      "company": "LG CNS",
       "en": {
-        "role": "Senior Full-Stack Engineer & Architect",
-        "summary": "Leading end-to-end delivery of Next.js + TypeScript SaaS products, edge API gateways, and high-craft interactive design systems."
+        "period": "2+ yrs — Present",
+        "role": "Senior Full-Stack Software Engineer",
+        "summary": "Architecting and delivering enterprise-scale web platforms, cloud-native services, and mission-critical full-stack applications."
       },
       "vi": {
-        "role": "Kỹ sư Full-Stack Cấp cao & Kiến trúc sư",
-        "summary": "Trực tiếp thiết kế và triển khai trọn vẹn các sản phẩm SaaS Next.js + TypeScript, cổng API Edge và hệ thống giao diện tương tác hiệu năng cao."
+        "period": "2+ năm — Hiện tại",
+        "role": "Kỹ sư Phần mềm Full-Stack Cấp cao",
+        "summary": "Thiết kế kiến trúc và phát triển các nền tảng web quy mô doanh nghiệp, dịch vụ cloud-native và ứng dụng full-stack trọng yếu."
       }
     },
     {
-      "period": "2022 — 2024",
-      "company": "CloudScale Systems",
+      "company": "NGSC",
       "en": {
+        "period": "2 yrs",
         "role": "Full-Stack Software Engineer",
-        "summary": "Built real-time collaboration workspaces, telemetry ingestion pipelines, and checkout infrastructure serving 2M+ monthly requests."
+        "summary": "Built high-traffic web applications, scalable backend APIs, and modern frontend systems across multiple production releases."
       },
       "vi": {
+        "period": "2 năm",
         "role": "Kỹ sư Phần mềm Full-Stack",
-        "summary": "Phát triển không gian cộng tác thời gian thực, luồng thu thập dữ liệu đo lường và hạ tầng thanh toán xử lý hơn 2 triệu yêu cầu mỗi tháng."
+        "summary": "Phát triển ứng dụng web lưu lượng cao, hệ thống backend API mở rộng và giao diện hiện đại cho nhiều sản phẩm vận hành thực tế."
       }
     },
     {
-      "period": "2021 — 2022",
-      "company": "Digital Craft Labs",
+      "company": "VNPT",
       "en": {
-        "role": "Frontend & Product Developer",
-        "summary": "Delivered responsive multi-locale web apps, accessible component libraries, and Core Web Vitals performance optimizations."
+        "period": "1 yr",
+        "role": "Software Engineer",
+        "summary": "Developed digital telecom platforms, internal enterprise portals, and reliable web services serving nationwide users."
       },
       "vi": {
-        "role": "Lập trình viên Frontend & Sản phẩm",
-        "summary": "Xây dựng ứng dụng web đa ngôn ngữ, thư viện component chuẩn truy cập và tối ưu hiệu năng Core Web Vitals."
+        "period": "1 năm",
+        "role": "Kỹ sư Phần mềm",
+        "summary": "Xây dựng các nền tảng số viễn thông, cổng thông tin doanh nghiệp và dịch vụ web ổn định phục vụ người dùng trên toàn quốc."
+      }
+    }
+  ],
+  "education": [
+    {
+      "period": "2017 — 2022",
+      "en": {
+        "school": "Hanoi University of Science and Technology (HUST)",
+        "program": "Engineering Degree"
+      },
+      "vi": {
+        "school": "Đại học Bách khoa Hà Nội",
+        "program": "Hệ Kỹ sư"
+      }
+    },
+    {
+      "period": "2014 — 2017",
+      "en": {
+        "school": "Nguyen Hue High School for the Gifted",
+        "program": "High School Diploma"
+      },
+      "vi": {
+        "school": "THPT Chuyên Nguyễn Huệ",
+        "program": "Trung học Phổ thông"
       }
     }
   ]

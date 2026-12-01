@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllProjectSlugs } from "@/lib/portfolio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://phungvansy.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://syphung.is-a.dev";
   const now = new Date();
 
   const projectEntries: MetadataRoute.Sitemap = getAllProjectSlugs().map((slug) => ({

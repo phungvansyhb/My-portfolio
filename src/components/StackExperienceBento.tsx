@@ -70,15 +70,32 @@ export function StackExperienceBento({
 
         <div className={styles.timeline}>
           {portfolioData.experience.map((exp) => (
-            <div key={`${exp.company}-${exp.period}`} className={styles.expItem}>
+            <div key={exp.company} className={styles.expItem}>
               <div className={styles.expTop}>
                 <span className={styles.expRole}>{exp[locale].role}</span>
-                <span className={styles.expPeriod}>{exp.period}</span>
+                <span className={styles.expPeriod}>{exp[locale].period}</span>
               </div>
               <div className={styles.expCompany}>{exp.company}</div>
               <p className={styles.expSummary}>{exp[locale].summary}</p>
             </div>
           ))}
+        </div>
+
+        <div className={styles.eduSection}>
+          <div className="mono-label">
+            {locale === "en" ? "Education" : "Học vấn"}
+          </div>
+          <div className={styles.eduList}>
+            {portfolioData.education.map((edu) => (
+              <div key={`${edu.en.school}-${edu.period}`} className={styles.eduItem}>
+                <div className={styles.expTop}>
+                  <span className={styles.expRole}>{edu[locale].school}</span>
+                  <span className={styles.expPeriod}>{edu.period}</span>
+                </div>
+                <div className={styles.expCompany}>{edu[locale].program}</div>
+              </div>
+            ))}
+          </div>
         </div>
       </article>
     </section>

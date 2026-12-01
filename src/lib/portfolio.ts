@@ -70,21 +70,34 @@ export interface ProductItem {
   vi: ProductLocaleContent;
 }
 
+export interface StatItem {
+  id: string;
+  en: { value: string; label: string };
+  vi: { value: string; label: string };
+}
+
 export interface ExperienceItem {
-  period: string;
   company: string;
-  en: { role: string; summary: string };
-  vi: { role: string; summary: string };
+  en: { period: string; role: string; summary: string };
+  vi: { period: string; role: string; summary: string };
+}
+
+export interface EducationItem {
+  period: string;
+  en: { school: string; program: string };
+  vi: { school: string; program: string };
 }
 
 export type PortfolioData = Omit<
   typeof rawData,
-  "products" | "projects" | "skills" | "experience"
+  "stats" | "products" | "projects" | "skills" | "experience" | "education"
 > & {
+  stats: StatItem[];
   products: ProductItem[];
   projects: ProjectItem[];
   skills: SkillGroup[];
   experience: ExperienceItem[];
+  education: EducationItem[];
 };
 
 export const portfolioData = rawData as unknown as PortfolioData;
